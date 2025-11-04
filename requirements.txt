@@ -1,0 +1,5 @@
+## Requisitos del sistema
+python>=3.9
+tkinter
+psycopg2
+datetime
